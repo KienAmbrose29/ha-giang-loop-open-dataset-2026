@@ -1,0 +1,127 @@
+{
+  "datasetName": "Ha Giang Loop Open Travel, Elevation, EV Charging & Pricing Dataset 2026",
+  "version": "2026.12",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attributionRequired": "HaGiangBooking.com - Tram Dieu Hanh Km0 Ha Giang (https://hagiangbooking.com/du-lieu-mo-ha-giang)",
+  "lastVerified": "2026-12-11",
+  "publisher": {
+    "name": "HaGiangBooking.com",
+    "url": "https://hagiangbooking.com",
+    "deskAddress": "Nguyen Trai Road, Km0 Milestone, Ha Giang City, Vietnam",
+    "hotline": "+84-900-230-888"
+  },
+  "zones": [
+    {
+      "order": 1,
+      "slug": "tp-ha-giang",
+      "nameVi": "TP. Ha Giang (Moc Km0)",
+      "elevationM": 120,
+      "distanceFromKm0": 0,
+      "lat": 22.8233,
+      "lng": 104.9836,
+      "directHomestayFromVnd": 380000,
+      "evFastCharging": true,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/tp-ha-giang"
+    },
+    {
+      "order": 2,
+      "slug": "quan-ba",
+      "nameVi": "Quan Ba & Lang Dao Nam Dam",
+      "elevationM": 1150,
+      "distanceFromKm0": 46,
+      "lat": 23.0658,
+      "lng": 104.9917,
+      "directHomestayFromVnd": 450000,
+      "evFastCharging": true,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/quan-ba"
+    },
+    {
+      "order": 3,
+      "slug": "yen-minh",
+      "nameVi": "Rung Thong Yen Minh & Doc Tham Ma",
+      "elevationM": 980,
+      "distanceFromKm0": 98,
+      "lat": 23.1181,
+      "lng": 105.1436,
+      "directHomestayFromVnd": 460000,
+      "evFastCharging": true,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/yen-minh"
+    },
+    {
+      "order": 4,
+      "slug": "dong-van",
+      "nameVi": "Pho Co Dong Van",
+      "elevationM": 1350,
+      "distanceFromKm0": 146,
+      "lat": 23.2769,
+      "lng": 105.3631,
+      "directHomestayFromVnd": 520000,
+      "evFastCharging": true,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/dong-van"
+    },
+    {
+      "order": 5,
+      "slug": "lung-cu",
+      "nameVi": "Ban Lo Lo Chai & Cot Co Lung Cu",
+      "elevationM": 1470,
+      "distanceFromKm0": 170,
+      "lat": 23.3636,
+      "lng": 105.3164,
+      "directHomestayFromVnd": 620000,
+      "evFastCharging": false,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/lung-cu"
+    },
+    {
+      "order": 6,
+      "slug": "meo-vac",
+      "nameVi": "Meo Vac, Lang Pa Vi & Deo Ma Pi Leng",
+      "elevationM": 1500,
+      "distanceFromKm0": 175,
+      "lat": 23.1622,
+      "lng": 105.4103,
+      "directHomestayFromVnd": 680000,
+      "evFastCharging": true,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/meo-vac"
+    },
+    {
+      "order": 7,
+      "slug": "du-gia",
+      "nameVi": "Thung Lung Du Gia & Thac Ba Tien",
+      "elevationM": 720,
+      "distanceFromKm0": 248,
+      "lat": 22.9367,
+      "lng": 105.2286,
+      "directHomestayFromVnd": 490000,
+      "evFastCharging": false,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/du-gia"
+    },
+    {
+      "order": 8,
+      "slug": "hoang-su-phi",
+      "nameVi": "Hoang Su Phi, Ban Phung & Chieu Lau Thi",
+      "elevationM": 1600,
+      "distanceFromKm0": 85,
+      "lat": 22.7419,
+      "lng": 104.6797,
+      "directHomestayFromVnd": 590000,
+      "evFastCharging": true,
+      "bookingHubUrl": "https://hagiangbooking.com/khu-vuc/hoang-su-phi"
+    }
+  ],
+  "statutoryFees2026": {
+    "nhoQueBoatShuttleIncludedVnd": "120000-150000",
+    "lungCuFlagpoleVnd": "25000-40000",
+    "lungCuElectricBuggyVnd": "15000-30000",
+    "vuongHmongKingPalaceVnd": "20000-30000",
+    "paoHouseSungLaVnd": "10000-20000",
+    "foreignerBorderPermitUsd": 10,
+    "foreignerBorderPermitVndApprox": 260000
+  },
+  "referenceUrls": {
+    "fuelAndEvDirectory": "https://hagiangbooking.com/tram-xang-sac-dien",
+    "ticketAndMarketTable": "https://hagiangbooking.com/ve-tham-quan",
+    "liveMountainWeather": "https://hagiangbooking.com/thoi-tiet",
+    "emergencyAndHospitals": "https://hagiangbooking.com/cuu-ho-khan-cap",
+    "smartTripBuilder": "https://hagiangbooking.com/lich-trinh"
+  }
+}
