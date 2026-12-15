@@ -21,7 +21,9 @@ Open-source, field-verified reference dataset covering the **8 core geographic z
 
 ## 2. Live Utilities & Zero-Ad Embeddable Widgets
 
-- **17 Petrolimex & VinFast/V-Green Charging Stations:** [Full Interactive Directory](https://hagiangbooking.com/tram-xang-sac-dien)
-- **2026 Ticket Fees & Ethnic Market Schedule:** [Verified Ticket Table](https://hagiangbooking.com/ve-tham-quan)
+- **17 Petrolimex & VinFast/V-Green Charging Stations (VI / EN):** [Vietnamese Interactive Map](https://hagiangbooking.com/tram-xang-sac-dien) | [English Fuel & EV Directory](https://hagiangbooking.com/en/petrol-and-ev-charging)
+- **2026 Ticket Fees & Ethnic Market Schedule (VI / EN):** [Vietnamese Fee Table](https://hagiangbooking.com/ve-tham-quan) | [English Entrance Fees & Market Calendar](https://hagiangbooking.com/en/ticket-prices-and-markets)
+- **25 Point-to-Point Local Motorbike Taxi Routes (Xe Om Km0):** [Fixed-Fare Route Table](https://hagiangbooking.com/xe-om)
 - **Ha Giang Border Permit Rules (10 USD Statutory Fee):** [English Border Permit Guide](https://hagiangbooking.com/en/border-permit)
 - **Emergency Hotlines & 5 District Hospitals:** [Safety & Hospital Directory](https://hagiangbooking.com/en/emergency-and-safety)
+- **4D3N / 5D4N Ha Giang to Cao Bang Corridor & Heated Homestay Benchmarks:** [Ha Giang - Cao Bang Route Matrix](https://hagiangbooking.com/cam-nang/lich-trinh-ha-giang-cao-bang-4n3d-5n4d-va-thang-dep-nhat-2026) | [8-Zone Heated Homestay Directory](https://hagiangbooking.com/cam-nang/top-homestay-dep-o-ha-giang-theo-8-khu-vuc-co-suoi-am-2026)
