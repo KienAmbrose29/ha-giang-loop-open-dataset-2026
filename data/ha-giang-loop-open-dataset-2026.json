@@ -3,7 +3,7 @@
   "version": "2026.12",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attributionRequired": "HaGiangBooking.com - Tram Dieu Hanh Km0 Ha Giang (https://hagiangbooking.com/du-lieu-mo-ha-giang)",
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-16",
   "publisher": {
     "name": "HaGiangBooking.com",
     "url": "https://hagiangbooking.com",
@@ -109,7 +109,10 @@
     }
   ],
   "statutoryFees2026": {
-    "nhoQueBoatShuttleIncludedVnd": "120000-150000",
+    "nhoQueBoatEffectiveDate": "2026-04-13",
+    "nhoQueBoatAdultOver120cmVnd": 150000,
+    "nhoQueBoatChildUpTo120cmVnd": 80000,
+    "nhoQueBoatOfficialPier": "Nho Que 1 Hydropower Dam Pier (Xin Cai turnoff off QL4C; includes 2-way shuttle, insurance & VAT)",
     "lungCuFlagpoleVnd": "25000-40000",
     "lungCuElectricBuggyVnd": "15000-30000",
     "vuongHmongKingPalaceVnd": "20000-30000",
