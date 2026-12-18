@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kienambrose29.github.io/ha-giang-loop-open-dataset-2026/sitemap.xml
