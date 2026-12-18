@@ -3,7 +3,9 @@
 Open-source, field-verified reference dataset covering the **8 core geographic zones**, **17 Petrolimex & VinFast/V-Green EV charging stations (60kW - 250kW)**, **2026 statutory attraction & Border Permit fees**, and **regional lodging benchmarks** across the UNESCO Dong Van Karst Plateau Global Geopark (Ha Giang, Vietnam).
 
 - **License:** Creative Commons Attribution 4.0 (`CC BY 4.0`)
+- **Interactive Web Portal (GitHub Pages):** [Ha Giang Loop 2026 Open Travel & EV Portal (`github.io`)](https://kienambrose29.github.io/ha-giang-loop-open-dataset-2026/)
 - **Primary Live Dataset & Embed Widgets:** [HaGiangBooking.com Open Data Hub](https://hagiangbooking.com/du-lieu-mo-ha-giang)
+- **Free Partner Widget Studio (VI / EN, Zero Ads):** [HaGiangBooking Partner Widget Studio](https://hagiangbooking.com/hop-tac#widget-doi-tac)
 - **Raw Machine-Readable JSON Endpoint:** [`https://hagiangbooking.com/data/ha-giang-loop-open-dataset-2026.json`](https://hagiangbooking.com/data/ha-giang-loop-open-dataset-2026.json)
 
 ## 1. 8-Zone Elevation, Distance & EV Fast-Charging Matrix
